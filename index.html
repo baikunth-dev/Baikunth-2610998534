@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plan a short morning bike ride with a route guide, a gear checklist and a sample budget from Switchback.">
+<title>Switchback • The first ten kilometres</title>
+<link rel="icon" href="wheel.svg">
+<link rel="stylesheet" href="bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+/* Internal CSS overrides the external .tag rule. */
+.tag {color:#27635c}
+#issue {color:#983719}
+</style>
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<header class="container">
+<nav aria-label="Main">
+<a class="brand" href="#top"><img src="wheel.svg" alt="" width="37"> Switchback</a>
+<div><a href="#route">Route</a><a href="#kit">Gear</a><a href="#contact">Contact</a><a href="#lab">Web lab</a></div>
+</nav>
+</header>
+<main class="container">
+<article>
+<div class="row align-items-center gy-4 intro">
+<div class="col-lg-5">
+<p id="issue" class="tag" style="color:#ad3816">Field notes &nbsp; / &nbsp; 01</p>
+<h1>The first ten kilometres<span>.</span></h1>
+<p class="lead">A slow Sunday ride, five kilometres out and five back. Leave the stopwatch at home.</p>
+<a class="action" href="#route">Plan the ride</a>
+</div>
+<div class="col-lg-7"><img class="art" src="ride.svg" alt="A winding road through pine forests and blue mountains in the morning sun"></div>
+</div>
+<section id="route" class="row gy-4">
+<div class="col-md-7 pe-md-5">
+<p class="tag">01 &nbsp; / &nbsp; The route</p>
+<h2>Pick a turning point</h2>
+<p>Start with a familiar stretch of quiet road or a cycle path. Find a landmark about five kilometres away on <a href="https://www.openstreetmap.org/">OpenStreetMap</a>. Check local conditions before heading out.</p>
+<ol>
+<li><b>0–2 km</b> &nbsp; Warm up in an easy gear.</li>
+<li><b>2–5 km</b> &nbsp; Settle into a conversational pace.</li>
+<li><b>5–10 km</b> &nbsp; Pause for water and retrace your route.</li>
+</ol></div>
+<aside class="col-md-5"><div class="note"><h3>Before rolling out</h3>
+<ul class="mb-0"><li>Check tyre pressure and both brakes.</li><li>Fit your helmet and switch on your lights.</li><li>Pack water, a spare tube and a pump.</li></ul></div></aside>
+</section>
+<section id="kit">
+<p class="tag">02 &nbsp; / &nbsp; Gear</p><h2>Pack a saddle bag</h2>
+<table><caption>Example prices in Indian rupees. Match the tube to your wheel size.</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Use</th><th scope="col">Price</th></tr></thead>
+<tbody><tr><th scope="row">Mini pump</th><td>Inflate a tyre</td><td>₹650</td></tr>
+<tr><th scope="row">Tyre levers</th><td>Lift the tyre bead</td><td>₹150</td></tr>
+<tr><th scope="row">Spare tube</th><td>Replace a punctured tube</td><td>₹300</td></tr></tbody>
+<tfoot><tr><th colspan="2" scope="row">Total</th><td>₹1,100</td></tr></tfoot></table>
+</section>
+</article>
+<section id="contact" class="row gy-3">
+<div class="col-lg-5"><p class="tag">03 &nbsp; / &nbsp; Contact</p><h2>Share a route</h2>
+<p class="pe-lg-5">Draft a note for the cycling club. This practice form only previews your message on this device.</p></div>
+<form class="col-lg-7" id="draft">
+<div class="row g-3">
+<label class="col-sm-6">Name<input class="form-control" name="rider" required maxlength="60" pattern=".*\S.*"></label>
+<label class="col-sm-6">Email<input class="form-control" name="email" type="email" required></label>
+<label>Topic<select class="form-select" name="topic"><option>Route idea</option><option>Gear question</option><option>Feedback</option></select></label>
+<fieldset><legend>Preferred terrain</legend>
+<label><input type="radio" name="terrain" value="Road" checked> Road</label>
+<label><input type="radio" name="terrain" value="Trail"> Trail</label></fieldset>
+<fieldset><legend>Include in the note</legend>
+<label><input type="checkbox" name="extra" value="Water stops"> Water stops</label>
+<label><input type="checkbox" name="extra" value="Repair shops"> Repair shops</label></fieldset>
+<label>Message<textarea class="form-control" rows="3" name="message" maxlength="600" required></textarea></label>
+</div>
+<button class="action" type="submit">Preview note</button>
+<button class="btn" type="reset">Clear</button>
+<output id="preview" aria-live="polite"></output>
+</form>
+</section>
+<section id="lab">
+<p class="tag">04 &nbsp; / &nbsp; Web lab</p><h2>Follow an HTTP request</h2>
+<p>The browser is the client. It asks a server for a file using GET. The server returns a status, headers and the file contents. The browser reads the SVG markup and draws the wheel.</p>
+<p>Open Developer Tools → Network, then press the button. Select <code>wheel.svg</code> to inspect Headers, Preview and Response. A successful fresh request usually returns 200 OK.</p>
+<button id="request" class="action">Request wheel.svg</button>
+<output id="response" aria-live="polite"></output>
+</section>
+</main>
+<footer class="container d-flex justify-content-between flex-wrap py-4"><span>Baikunth Sharma · IWT practicals</span><a href="#top">Back to top ↑</a></footer>
+</body></html>

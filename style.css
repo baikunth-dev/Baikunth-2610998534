@@ -1,0 +1,38 @@
+body{background:#fbf7ed;color:#102f33;font-family:Arial,sans-serif;line-height:1.6}
+.container{max-width:1140px;width:94%}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:#b33b16}
+nav,nav div,.brand{display:flex;align-items:center;justify-content:space-between;gap:1.55rem}
+nav{padding:1.3rem 0;border-bottom:1px solid #b7c2b9}
+nav a{text-decoration:none;font-weight:600}
+.brand{gap:.5rem;font-size:1.5rem;letter-spacing:-.055em}
+.intro{padding:4rem 0}
+.art{width:100%;border-radius:1.3rem;animation:arrive .7s ease-out}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1,h2,h3{font-family:Georgia,serif;letter-spacing:-.05em}
+h1{font-size:clamp(3.15rem,6vw,5.45rem);line-height:.98;margin:1.35rem 0}
+h1 span{color:#ee612f}
+h2{font-size:clamp(2.15rem,4vw,3.25rem);margin-bottom:1rem}
+.tag{font: bold .78rem monospace;letter-spacing:.13em;text-transform:uppercase;color:#163b40}
+.tag::before{content:"";display:inline-block;width:1.7em;height:3px;background:currentColor;vertical-align:middle;margin-right:.8em}
+.action{display:inline-block;min-width:9rem;margin:1rem 0;padding:.8em 1.45em;background:#123e40;color:white;border:none;border-radius:2em;text-decoration:none;font-weight:bold;transition:transform .2s,background .2s}
+.action::after{content:" ↗";margin-left:.55em}
+.action:hover{transform:translateY(-3px);background:#aa3916;color:white}
+.action:active{transform:scale(.96)}
+section,footer{border-top:1px solid #b7c2b9}
+section{padding:3rem 0;scroll-margin-top:1rem}
+section.row{margin-inline:0}
+section.row>*{padding-left:0}
+.note,output:not(:empty){background:#dbeae0;border:1px solid #a4c6b5;padding:1.6rem;border-radius:1rem;margin:.6rem auto}
+li{padding:.3em 0}
+table{width:100%;border-collapse:separate;border-spacing:2px}
+th,td{padding:.8em;border:1px solid #b7c2b9}
+thead,tfoot{background:#dbeae0}
+td:last-child,thead th:last-child{text-align:right}
+label,legend{font-size:1rem;font-weight:600}
+fieldset label{margin-right:1em;font-weight:400}
+input{accent-color:#123e40}
+output{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+#lab p:not(.tag){max-width:70ch}
+@media(max-width:600px){nav{flex-direction:column;gap:.6rem}nav div{width:100%;gap:.3rem;font-size:.92rem}.intro,section{padding:2rem 0}th,td{padding:.4em;font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.art{animation:none}.action{transition:none}}
