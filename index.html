@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Plan a short morning bike ride with a route guide, a gear checklist and a sample budget from Switchback.">
-<title>Switchback • The first ten kilometres</title>
+<title>IWT Practical File | Baikunth Sharma</title>
 <link rel="icon" href="wheel.svg">
 <link rel="stylesheet" href="bootstrap.min.css">
 <link rel="stylesheet" href="style.css">
@@ -13,26 +13,71 @@
 .tag {color:#27635c}
 #issue {color:#983719}
 </style>
-<script src="app.js" defer></script>
-</head>
-<body id="top">
-<header class="container">
-<nav aria-label="Main">
-<a class="brand" href="#top"><img src="wheel.svg" alt="" width="37"> Switchback</a>
-<div><a href="#route">Route</a><a href="#kit">Gear</a><a href="#contact">Contact</a><a href="#lab">Web lab</a></div>
-</nav>
-</header>
-<main class="container">
-<article>
-<div class="row align-items-center gy-4 intro">
+
+<style>
+[hidden]{display:none!important}
+.mast,.pager{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;padding:20px 0}
+.mast{border-bottom:1px solid #b7c2b9}
+.mast a{font-weight:bold;text-decoration:none}
+.mast small{font-family:monospace}
+.cover{padding:2.2rem 0}
+.cover h1{font-size:clamp(2.8rem,6vw,5.2rem)}
+.cover img{width:100%;height:215px;object-fit:cover;border-radius:16px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;margin-bottom:2rem}
+.links a{display:flex;align-items:center;gap:1em;text-decoration:none;border-top:1px solid #aebeb5;padding:1.1em .3em;font-size:1.1rem;font-weight:600}
+.links span{font:600 .83rem monospace;color:#9e371e}
+.links a::after{content:"↗";margin-left:auto}
+.links a:hover,.links a:focus-visible{background:#e2ede4}
+.demo{padding:32px 0}
+.demo h1{font-size:clamp(2rem,5vw,3.9rem)}
+.demo .intro{padding:1.6rem 0}
+.demo .intro h2{font-size:clamp(2rem,5vw,4rem)}
+.demo section{padding:1.5rem 0}
+#sample{width:100%;max-width:440px;background:#f6dbab;padding:20px;border:5px solid #ad471d;margin:16px auto}
+.track{background:#dbeae0;padding:1px 12px}
+.highlight{color:#27635c}
+#swatch{color:#973915}
+.demo nav{background:#deece4;padding:1rem}
+.pager{border-top:1px solid #b7c2b9}
+@keyframes spin{to{transform:rotate(360deg)}}
+.motion{background:#143e41;padding:40px;text-align:center;border-radius:15px}
+.motion img{display:block;margin:auto;animation:spin 5s linear infinite}
+.motion.paused img{animation-play-state:paused}
+.motion button{background:#fff4d4;color:#173437}
+.motion button:hover{background:#f7bc72}
+@media(max-width:700px){.links{grid-template-columns:1fr}.cover img{height:150px}.cover{padding:1.5rem 0}.links a{font-size:1rem}.demo nav div{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.motion img{animation-play-state:paused}.motion.play img{animation-play-state:running}}
+</style></head>
+<body class="container">
+<header class="mast"><a href="#index"><img src="wheel.svg" width="34" alt=""> &nbsp; IWT Lab Manual</a><small>26CSE0106 &nbsp; / &nbsp; Group GA</small></header>
+<main><div id="index">
+<div class="row align-items-center gy-3 cover"><div class="col-md-8"><p class="tag">Introduction to Web Technologies</p>
+<h1>Practical file<span>.</span></h1><p class="lead mb-0">Baikunth Sharma &nbsp; / &nbsp; 2610998534</p></div>
+<div class="col-md-4"><img src="ride.svg" alt="An illustrated road through the mountains"></div></div><div class="links"><a href="#lab1"><span>LAB 01</span>Client and server</a>
+<a href="#lab2"><span>LAB 02</span>Semantic HTML blog</a>
+<a href="#lab3"><span>LAB 03</span>Contact form and products</a>
+<a href="#lab4"><span>LAB 04</span>CSS specificity</a>
+<a href="#lab5"><span>LAB 05</span>The CSS box model</a>
+<a href="#lab6"><span>LAB 06</span>Responsive navigation</a>
+<a href="#lab7"><span>LAB 07</span>Hover and animation</a>
+<a href="#lab8"><span>LAB 08</span>Bootstrap grid</a>
+</div></div><div class="demo" id="lab1" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 01 / 08</p><h1>Client and server</h1>
+<p class="tag">HTTP &nbsp; / &nbsp; GET</p><h2>Follow an HTTP request</h2>
+<p>The browser is the client. It asks a server for a file using GET. The server returns a status, headers and the file contents. The browser reads the SVG markup and draws the wheel.</p>
+<p>Open Developer Tools → Network, then press the button. Select <code>wheel.svg</code> to inspect Headers, Preview and Response. A successful fresh request usually returns 200 OK.</p>
+<button id="request" class="action">Request wheel.svg</button>
+<output id="response" aria-live="polite"></output>
+<div class="pager"><a href="#index">Index</a><a href="#lab2">Next activity →</a></div></div>
+<div class="demo" id="lab2" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 02 / 08</p><h1>Semantic HTML blog</h1><article>
+<header class="row align-items-center gy-4 intro">
 <div class="col-lg-5">
 <p id="issue" class="tag" style="color:#ad3816">Field notes &nbsp; / &nbsp; 01</p>
-<h1>The first ten kilometres<span>.</span></h1>
+<h2>The first ten kilometres<span>.</span></h2>
 <p class="lead">A slow Sunday ride, five kilometres out and five back. Leave the stopwatch at home.</p>
 <a class="action" href="#route">Plan the ride</a>
 </div>
 <div class="col-lg-7"><img class="art" src="ride.svg" alt="A winding road through pine forests and blue mountains in the morning sun"></div>
-</div>
+</header>
 <section id="route" class="row gy-4">
 <div class="col-md-7 pe-md-5">
 <p class="tag">01 &nbsp; / &nbsp; The route</p>
@@ -46,7 +91,8 @@
 <aside class="col-md-5"><div class="note"><h3>Before rolling out</h3>
 <ul class="mb-0"><li>Check tyre pressure and both brakes.</li><li>Fit your helmet and switch on your lights.</li><li>Pack water, a spare tube and a pump.</li></ul></div></aside>
 </section>
-<section id="kit">
+</article><div class="pager"><a href="#index">Index</a><a href="#lab3">Next activity →</a></div></div>
+<div class="demo" id="lab3" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 03 / 08</p><h1>Contact form and products</h1><section id="kit">
 <p class="tag">02 &nbsp; / &nbsp; Gear</p><h2>Pack a saddle bag</h2>
 <table><caption>Example prices in Indian rupees. Match the tube to your wheel size.</caption>
 <thead><tr><th scope="col">Item</th><th scope="col">Use</th><th scope="col">Price</th></tr></thead>
@@ -55,7 +101,6 @@
 <tr><th scope="row">Spare tube</th><td>Replace a punctured tube</td><td>₹300</td></tr></tbody>
 <tfoot><tr><th colspan="2" scope="row">Total</th><td>₹1,100</td></tr></tfoot></table>
 </section>
-</article>
 <section id="contact" class="row gy-3">
 <div class="col-lg-5"><p class="tag">03 &nbsp; / &nbsp; Contact</p><h2>Share a route</h2>
 <p class="pe-lg-5">Draft a note for the cycling club. This practice form only previews your message on this device.</p></div>
@@ -77,13 +122,67 @@
 <output id="preview" aria-live="polite"></output>
 </form>
 </section>
-<section id="lab">
-<p class="tag">04 &nbsp; / &nbsp; Web lab</p><h2>Follow an HTTP request</h2>
-<p>The browser is the client. It asks a server for a file using GET. The server returns a status, headers and the file contents. The browser reads the SVG markup and draws the wheel.</p>
-<p>Open Developer Tools → Network, then press the button. Select <code>wheel.svg</code> to inspect Headers, Preview and Response. A successful fresh request usually returns 200 OK.</p>
-<button id="request" class="action">Request wheel.svg</button>
-<output id="response" aria-live="polite"></output>
-</section>
-</main>
-<footer class="container d-flex justify-content-between flex-wrap py-4"><span>Baikunth Sharma · IWT practicals</span><a href="#top">Back to top ↑</a></footer>
-</body></html>
+<div class="pager"><a href="#index">Index</a><a href="#lab4">Next activity →</a></div></div>
+<div class="demo" id="lab4" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 04 / 08</p><h1>CSS specificity</h1><p>Four rules compete to colour the blog label. Select a rule to see which declaration wins.</p>
+<label>Active styles <select id="rule" class="form-select"><option>External class only</option><option>Internal class after external class</option><option>Internal ID selector</option><option selected>Inline colour</option></select></label>
+<div class="note mt-4"><p class="tag highlight" id="swatch" style="color:#16469a">Switchback / Field notes</p><h2>The first ten kilometres</h2><p>A Sunday morning ride to the edge of town.</p></div>
+<output id="winner" aria-live="polite"></output>
+<p>The external .tag and internal .highlight have equal specificity, so the later declaration wins. The ID outranks both classes. The inline colour takes priority over these normal author rules.</p><div class="pager"><a href="#index">Index</a><a href="#lab5">Next activity →</a></div></div>
+<div class="demo" id="lab5" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 05 / 08</p><h1>The CSS box model</h1><p>Change the padding and border to see how much room remains for the content in a border-box layout.</p>
+<label class="d-block">Padding <input type="range" id="pad" min="0" max="48" value="20"></label>
+<label class="d-block">Border <input type="range" id="edge" min="0" max="16" value="5"></label>
+<div class="track"><div id="sample"><h3>At the turning point</h3>Pause for water before riding back.</div></div>
+<output id="measure" aria-live="polite"></output><p>The 16px vertical margins sit outside the border. The panel uses 100% width up to 440px, while the page uses rem and em for type and spacing.</p><div class="pager"><a href="#index">Index</a><a href="#lab6">Next activity →</a></div></div>
+<div class="demo" id="lab6" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 06 / 08</p><h1>Responsive navigation</h1>
+<nav aria-label="Main">
+<a class="brand" href="#lab6"><img src="wheel.svg" alt="" width="37"> Switchback</a>
+<div><a href="#plan">Route</a><a href="#lab3">Gear and contact</a><a href="#lab1">Web lab</a></div>
+</nav>
+<div id="plan" class="row align-items-center gy-4 py-4"><div class="col-md-6"><h2>Sunday route</h2><p>The navigation uses Flexbox to space and align links. At 600px or below, the links move under the brand.</p><output id="width"></output></div><div class="col-md-6"><img src="ride.svg" class="art" alt="Mountain road"></div></div><div class="pager"><a href="#index">Index</a><a href="#lab7">Next activity →</a></div></div>
+<div class="demo" id="lab7" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 07 / 08</p><h1>Hover and animation</h1><p class="tag">Motion study</p><p>Hover over the control, then press and hold it. The button rises on hover and shrinks while pressed. The line and arrow come from ::before and ::after.</p>
+<div class="motion"><img src="wheel.svg" width="130" alt="Rotating Switchback emblem"><button class="action" id="toggle">Pause rotation</button></div><div class="pager"><a href="#index">Index</a><a href="#lab8">Next activity →</a></div></div>
+<div class="demo" id="lab8" hidden><a href="#index">← All practicals</a><p class="tag mt-4">Lab activity 08 / 08</p><h1>Bootstrap grid</h1><p>Each card spans 12 columns on phones, 6 on medium screens and 4 on large screens. Resize the window to see the Bootstrap grid reflow.</p><div class="row g-4 mb-5"><div class="col-12 col-md-6 col-lg-4"><div class="note h-100"><h3>Route notes</h3><p>Plan a ten-kilometre morning ride.</p><a href="#lab2">Open activity 2</a></div></div><div class="col-12 col-md-6 col-lg-4"><div class="note h-100"><h3>Gear checklist</h3><p>Compare the kit and prices.</p><a href="#lab3">Open activity 3</a></div></div><div class="col-12 col-md-6 col-lg-4"><div class="note h-100"><h3>Navigation</h3><p>Try the compact mobile menu.</p><a href="#lab6">Open activity 6</a></div></div></div><p>Published from the main branch using GitHub Pages. <a href="https://github.com/baikunth-dev/Baikunth-2610998534">View the source repository</a></p><div class="pager"><a href="#index">Index</a></div></div>
+</main><footer class="py-3">Chitkara University, Punjab · Semester 1 · 2026</footer>
+<script src="app.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const rule = el('rule'), swatch = el('swatch');
+function colour() {
+    const level = rule.selectedIndex;
+    swatch.classList.toggle('highlight', level > 0);
+    swatch.id = level > 1 ? 'swatch' : 'plain';
+    swatch.style.color = level === 3 ? '#16469a' : '';
+    el('winner').textContent = rule.value + ' — ' + getComputedStyle(swatch).color;
+}
+rule.onchange = colour;
+function measureBox() {
+    const p = +el('pad').value, b = +el('edge').value;
+    const box = el('sample');
+    box.style.padding = p+'px';
+    box.style.borderWidth = b+'px';
+    const w = box.offsetWidth;
+    el('measure').textContent = 'Content ' + (w-2*(p+b)) + 'px + padding 2 × ' + p +
+        'px + border 2 × ' + b + 'px = ' + w + 'px';
+    el('width').textContent = innerWidth+'px wide · '+(innerWidth<=600?'Stacked':'Horizontal');
+}
+el('pad').oninput = el('edge').oninput = measureBox;
+window.addEventListener('resize',measureBox);
+let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+function motion() {
+    el('toggle').parentElement.className = 'motion ' + (playing?'play':'paused');
+    el('toggle').textContent = playing?'Pause rotation':'Start rotation';
+}
+el('toggle').onclick = () => { playing = !playing; motion(); };
+function showLab() {
+    const hash = location.hash.slice(1);
+    const target = el(hash);
+    const current = target?.closest('.demo') || el('index');
+    document.querySelectorAll('.demo,#index').forEach(page => page.hidden = page !== current);
+    document.title = (current.querySelector('h1').textContent) + ' | IWT · Baikunth Sharma';
+    colour(); measureBox(); motion();
+    if (target && target !== current && current.contains(target)) target.scrollIntoView();
+    else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',showLab);
+showLab();
+</script></body></html>
